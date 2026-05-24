@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700;900&family=JetBrains+Mono:wght@400;700&display=swap');
+
+:root {
+  --bg-primary: #060b18;
+  --bg-secondary: #0d1526;
+  --bg-card: #111d35;
+  --bg-card-hover: #192540;
+  --accent-gold: #f0a500;
+  --accent-gold-dim: #8a5e00;
+  --accent-blue: #00d4ff;
+  --accent-blue-dim: #005f75;
+  --accent-green: #00ff88;
+  --accent-red: #ff3366;
+  --accent-purple: #9d4edd;
+  --text-primary: #e8eaf0;
+  --text-secondary: #8892aa;
+  --text-dim: #3a4560;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Rajdhani', sans-serif;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--accent-blue-dim); border-radius: 3px; }
